@@ -18,3 +18,7 @@ class Node
 
 };
 
+class BinaryTree
+{
+
+};
