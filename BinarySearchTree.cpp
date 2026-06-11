@@ -127,3 +127,61 @@ class BinaryTree
           }
 };
 
+int main()
+{
+    BinaryTree obj;
+
+    while (true)
+    {
+        cout << "\nMenu" << endl;
+        cout << "1. Implement Insert Operation" << endl;
+        cout << "2. Perform Inorder Traversal" << endl;
+        cout << "3. Perform Preorder Traversal" << endl;
+        cout << "4. Perform Postorder Traversal" << endl;
+        cout << "5. exit" << endl;
+        cout << "\nEnter your choice (1-5) : ";
+
+        char ch;
+        cin >> ch;
+
+        cout << endl;
+
+        switch (ch)
+        {
+            case '1':
+            {
+                cout << "enter a word :";
+                string word;
+                cin >> word;
+                obj.insert(word);
+                break;
+            }
+            case '2':
+            {
+                obj.inorder(obj.ROOT);
+                break;
+            }
+            case '3':
+            {
+                obj.preorder(obj.ROOT);
+                break;
+            }
+            case '4':
+            {
+                obj.postorder(obj.ROOT);
+                break;
+            }
+            case '5':
+            {
+                return 0;
+            }
+            default:
+            {
+              cout << "invalid option !!!" << endl;
+              break;
+            }
+          }
+        }
+        return 0;
+}
+
